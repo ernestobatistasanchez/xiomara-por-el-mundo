@@ -1,4 +1,11 @@
 {
   "schema": 1,
-  "chapters": []
+  "chapters": [
+    {
+      "number": 5,
+      "revision": 1,
+      "bytes": 20500017,
+      "sha256": "370d840fc9f8f01f17030f0c517b02a83f6b4455b50008168e87016f4501c9a2"
+    }
+  ]
 }
